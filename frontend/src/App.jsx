@@ -1,13 +1,10 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import BecomeATrainer from './pages/BecomeATrainer';
-import IntervistaAI from './pages/IntervistaAI';
-import HireTrainers from './pages/HireTrainers';
 import TTTCertification from './pages/TTTCertification';
-import RecruitTalent from './pages/RecruitTalent';
 import TrainingSolutions from './pages/TrainingSolutions';
 import FinancialServices from './pages/FinancialServices';
 import TalentAcquisition from './pages/TalentAcquisition';
@@ -47,7 +44,6 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/become-a-trainer" element={<BecomeATrainer />} />
-            <Route path="/intervista-ai" element={<IntervistaAI />} />
             <Route path="/training-solutions" element={<TrainingSolutions />} />
             <Route path="/financial-services" element={<FinancialServices />} />
             <Route path="/talent-acquisition" element={<TalentAcquisition />} />

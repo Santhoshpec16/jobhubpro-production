@@ -1,9 +1,7 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { 
   CheckCircle2, 
   ArrowRight, 
-  Users, 
-  Award, 
   Building2, 
   Landmark, 
   Truck, 
@@ -12,13 +10,8 @@ import {
   GraduationCap, 
   Phone, 
   MessageCircle, 
-  Zap, 
-  X,
-  MessageSquare,
-  Sparkles
+  X
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
-import Button from '../components/Button';
 import './TrainingSolutions.css';
 
 const TrainingSolutions = () => {

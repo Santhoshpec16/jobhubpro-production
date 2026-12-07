@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Award, CheckCircle, Mail, User, Phone, ArrowLeft, Shield } from 'lucide-react';
+import { useState } from 'react';
+import { Award, CheckCircle, Mail, User, Phone, ArrowLeft } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Button from '../components/Button';
 import './TTTCertification.css';

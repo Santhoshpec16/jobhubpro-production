@@ -1,4 +1,3 @@
-import React from 'react';
 import './Terms.css';
 
 const Terms = () => {
@@ -11,7 +10,7 @@ const Terms = () => {
 
           <section className="terms-section">
             <h2>1. Scope of Services</h2>
-            <p>Blaze Tech Solutions provides intelligent workforce solutions, connecting certified trainers, organizations, and job seekers through our AI-driven platform. Our services include trainer empanelment, enterprise training matchmaking, and the Intervista AI platform for interview assessment.</p>
+            <p>Blaze Tech Solutions provides intelligent workforce solutions, connecting certified trainers, organizations, and job seekers through our AI-driven platform. Our services include trainer empanelment and enterprise training matchmaking.</p>
           </section>
 
           <section className="terms-section">

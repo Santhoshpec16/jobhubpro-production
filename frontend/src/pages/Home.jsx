@@ -1,5 +1,4 @@
-import React from 'react';
-import { ArrowRight, CheckCircle2, BarChart2, Shield, Users, Briefcase, PlayCircle, Star, Zap, Award, Globe, TrendingUp, Handshake, MessageCircle, Eye, BookOpen } from 'lucide-react';
+import { ArrowRight, BarChart2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Button from '../components/Button';
 import './Home.css';

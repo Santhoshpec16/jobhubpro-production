@@ -1,8 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { 
   CheckCircle2, 
-  ArrowRight, 
-  BookOpen, 
   TrendingUp, 
   ShieldCheck, 
   Calculator, 
@@ -12,11 +10,7 @@ import {
   FileText, 
   Phone, 
   MessageCircle, 
-  Mail, 
-  Building,
-  Layers,
-  Sparkles,
-  Users
+  Mail
 } from 'lucide-react';
 import './FinancialServices.css';
 

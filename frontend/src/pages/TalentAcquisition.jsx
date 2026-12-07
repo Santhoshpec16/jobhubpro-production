@@ -1,21 +1,12 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { 
-  CheckCircle2, 
   ArrowRight, 
-  Search, 
-  Users, 
-  Briefcase, 
-  Building2, 
-  ShieldCheck, 
-  Clock, 
-  Target, 
   Send, 
   Phone, 
   MessageCircle, 
   Mail, 
   X,
-  Sparkles,
-  Award
+  Sparkles
 } from 'lucide-react';
 import './TalentAcquisition.css';
 
@@ -43,69 +34,6 @@ const TalentAcquisition = () => {
     setIsModalOpen(false);
     setFormSubmitted(false);
   };
-
-  const industriesList = [
-    {
-      title: "AEROSPACE & DEFENCE",
-      items: ["Aerospace", "Defence", "Aviation Services"]
-    },
-    {
-      title: "AGRICULTURE & AGRIBUSINESS",
-      items: ["Crop Production", "Agritech", "Agribusiness"]
-    },
-    {
-      title: "AUTOMOTIVE INDUSTRIES",
-      items: ["Manufacturing", "Components", "Services"]
-    },
-    {
-      title: "BFSI SECTOR",
-      items: ["Banking", "Finance", "Insurance"]
-    },
-    {
-      title: "EDUCATION & TRAINING",
-      items: ["Education", "Training", "EdTech"]
-    },
-    {
-      title: "ENERGY SECTOR",
-      items: ["Renewable", "Non-renewable Energy"]
-    },
-    {
-      title: "ENVIRONMENTAL SERVICES",
-      items: ["Waste Management", "Consulting"]
-    },
-    {
-      title: "FMCG SECTOR",
-      items: ["Food and Beverages", "Personal Care"]
-    },
-    {
-      title: "GCC SECTOR",
-      items: ["Shared Services", "IT & ITES", "KPO"]
-    },
-    {
-      title: "HEALTHCARE & PHARMACEUTICALS",
-      items: ["Pharmaceuticals", "Services", "Devices"]
-    },
-    {
-      title: "HOSPITALITY & TOURISM",
-      items: ["Hotels & Resorts", "Travel & Tourism"]
-    },
-    {
-      title: "INFRASTRUCTURE SECTOR",
-      items: ["Construction", "Real Estate"]
-    },
-    {
-      title: "BPO SECTOR",
-      items: ["Customer Support", "Voice & Non-Voice Support", "Operations"]
-    },
-    {
-      title: "LEGAL & PROFESSIONAL",
-      items: ["Legal Services", "Consulting"]
-    },
-    {
-      title: "LOGISTICS & SUPPLY CHAIN",
-      items: ["Warehousing", "Transportation"]
-    }
-  ];
 
   return (
     <div className="ta-page">

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import './Navbar.css';
@@ -10,7 +10,6 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Intervista AI', path: '/intervista-ai' },
     { name: 'Training Solutions', path: '/training-solutions' },
     { name: 'Financial Services', path: '/financial-services' },
     { name: 'Talent Acquisition & Recruitment', path: '/talent-acquisition' }

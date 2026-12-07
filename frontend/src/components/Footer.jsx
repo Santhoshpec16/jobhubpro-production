@@ -1,6 +1,4 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
-import { Zap, MessageCircle } from 'lucide-react';
 import './Footer.css';
 
 const LinkedinIcon = ({ size = 20, ...props }) => (
@@ -56,13 +54,6 @@ const Footer = () => {
           </div>
           
           <div className="footer-links">
-            <div className="footer-col">
-              <h4 className="footer-heading">Partner</h4>
-              <ul>
-                <li><Link to="/intervista-ai">Intervista</Link></li>
-              </ul>
-            </div>
-            
             <div className="footer-col">
               <h4 className="footer-heading">Support</h4>
               <ul>

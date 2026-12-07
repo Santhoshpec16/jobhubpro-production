@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Shield, Users, Building, User, Mail, Phone, BookOpen, Clock, ChevronDown, CheckCircle, MapPin, Check } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Shield, Users, Building, User, Mail, Phone, BookOpen, ChevronDown, CheckCircle, MapPin } from 'lucide-react';
 import Button from '../components/Button';
 import { supabase } from '../supabaseClient';
 import './HireTrainers.css';
@@ -23,11 +23,9 @@ const HireTrainers = () => {
   });
 
   const [isVerifying, setIsVerifying] = useState(false);
-  const [verificationSent, setVerificationSent] = useState(false);
   const [emailVerified, setEmailVerified] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [message, setMessage] = useState('');
-  const [isSuccess, setIsSuccess] = useState(false);
 
   useEffect(() => {
     let interval;
@@ -42,7 +40,6 @@ const HireTrainers = () => {
           if (data.verified) {
             clearInterval(interval);
             setEmailVerified(true);
-            setVerificationSent(false);
             setStep(3);
           }
         } catch (e) {
@@ -101,9 +98,8 @@ const HireTrainers = () => {
           setMessage(data.error);
         } else {
           setStep(2);
-          setVerificationSent(true);
         }
-      } catch (err) {
+      } catch {
         setIsVerifying(false);
         setMessage('Failed to send verification email. Is the server running?');
       }
@@ -195,7 +191,6 @@ const HireTrainers = () => {
         console.error('Failed to send confirmation email', e);
       }
 
-      setIsSuccess(true);
       setStep(5);
     } catch (err) {
       setMessage(err.message);
@@ -205,9 +200,7 @@ const HireTrainers = () => {
   };
 
   const handleReset = () => {
-    setIsSuccess(false);
     setEmailVerified(false);
-    setVerificationSent(false);
     setStep(1);
     setFormData({
       org_name: '', contact_person: '', email: '', mobile: '', domain: '', industry: '', num_trainers: '',

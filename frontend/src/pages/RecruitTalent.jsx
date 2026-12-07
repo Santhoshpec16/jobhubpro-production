@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Shield, Users, Building, User, Mail, Phone, Briefcase, CheckCircle, MapPin, Check, FileText, Layers } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Shield, Users, Building, User, Mail, Phone, Briefcase, CheckCircle, MapPin, Layers } from 'lucide-react';
 import Button from '../components/Button';
 import { supabase } from '../supabaseClient';
 import './RecruitTalent.css';
@@ -20,11 +20,9 @@ const RecruitTalent = () => {
   });
 
   const [isVerifying, setIsVerifying] = useState(false);
-  const [verificationSent, setVerificationSent] = useState(false);
   const [emailVerified, setEmailVerified] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [message, setMessage] = useState('');
-  const [isSuccess, setIsSuccess] = useState(false);
 
   useEffect(() => {
     let interval;
@@ -39,7 +37,6 @@ const RecruitTalent = () => {
           if (data.verified) {
             clearInterval(interval);
             setEmailVerified(true);
-            setVerificationSent(false);
             setStep(3);
           }
         } catch (e) {
@@ -99,9 +96,8 @@ const RecruitTalent = () => {
           setMessage(data.error);
         } else {
           setStep(2);
-          setVerificationSent(true);
         }
-      } catch (err) {
+      } catch {
         setIsVerifying(false);
         setMessage('Failed to send verification email. Is the server running?');
       }
@@ -187,7 +183,6 @@ const RecruitTalent = () => {
         console.error('Failed to send confirmation email', e);
       }
 
-      setIsSuccess(true);
       setStep(5);
     } catch (err) {
       setMessage(err.message);
@@ -197,9 +192,7 @@ const RecruitTalent = () => {
   };
 
   const handleReset = () => {
-    setIsSuccess(false);
     setEmailVerified(false);
-    setVerificationSent(false);
     setStep(1);
     setFormData({
       company_name: '',

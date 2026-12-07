@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Globe, Award, Shield, CheckCircle, MailCheck, UploadCloud, X, ArrowRight, Zap } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Globe, Award, Shield, CheckCircle, MailCheck, UploadCloud, ArrowRight, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Button from '../components/Button';
 import { supabase } from '../supabaseClient';
@@ -108,7 +108,7 @@ const BecomeATrainer = () => {
         } else {
           setStep(2);
         }
-      } catch (err) {
+      } catch {
         setIsLoading(false);
         setMessage('Failed to send verification email. Is the server running?');
       }
